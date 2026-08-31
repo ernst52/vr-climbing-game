@@ -1,0 +1,9 @@
+{
+	"projectId": 1,
+	"projectName": "VRclimbing",
+	"scene": "SampleScene",
+	"creator": "Postdata",
+	"version": "2.0.5",
+	"port": 8000,
+	"application": "Unity 6000.3.18f1"
+}
