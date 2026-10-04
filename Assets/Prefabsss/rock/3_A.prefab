@@ -1,0 +1,912 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6233198356389761449
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7531132533583885170}
+  - component: {fileID: 7841013018307280801}
+  - component: {fileID: 303682923390560725}
+  - component: {fileID: 8020717663983758407}
+  - component: {fileID: 8522521462531759681}
+  - component: {fileID: 4143968559062161361}
+  m_Layer: 0
+  m_Name: 3_A
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7531132533583885170
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6233198356389761449}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 500.6626, y: -0.0000000046789523, z: -8.719458}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7841013018307280801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6233198356389761449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb977b126bc1b4f15813dcf9da9bb600, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.ProBuilder::UnityEngine.ProBuilder.PolyShape
+  m_Points:
+  - {x: 0, y: 0, z: 0}
+  - {x: 4.270508, y: -0.000000019618653, z: -3.5637207}
+  - {x: 2.6689758, y: 0.00000019145983, z: -7.2278137}
+  - {x: 3.6932983, y: 0.00000033756675, z: -7.927641}
+  - {x: 6.6976013, y: 0.00000039224955, z: -6.801903}
+  - {x: 7.8929443, y: 0.0000003245342, z: -4.207818}
+  - {x: 6.425537, y: 0.0000004371937, z: -1.277132}
+  - {x: 2.0996704, y: -0.00000027307448, z: 0.74178314}
+  m_Extrude: 1.3170967
+  m_EditMode: 0
+  m_FlipNormals: 0
+  isOnGrid: 1
+--- !u!23 &303682923390560725
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6233198356389761449}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &8020717663983758407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6233198356389761449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8233d90336aea43098adf6dbabd606a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.ProBuilder::UnityEngine.ProBuilder.ProBuilderMesh
+  m_MeshFormatVersion: 2
+  m_Faces:
+  - m_Indexes: 060000000700000000000000060000000000000005000000050000000000000004000000000000000300000004000000000000000100000003000000020000000100000000000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 08000000090000000a000000090000000b0000000a000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 1
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 0c0000000d0000000e0000000d0000000f0000000e000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 1
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 100000001100000012000000110000001300000012000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 1
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 140000001500000016000000150000001700000016000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 1
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 18000000190000001a000000190000001b0000001a000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 1
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 5b0000005d0000005a0000005d0000005e0000005a0000005b0000005c0000005d000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 1c0000001d0000001e0000001d0000001f0000001e000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 1
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 200000002100000022000000210000002300000022000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 1
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 260000002500000024000000260000002700000025000000
+    m_SmoothingGroup: -1
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 2a00000029000000280000002a0000002b00000029000000
+    m_SmoothingGroup: -1
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 2e0000002d0000002c0000002e0000002f0000002d000000
+    m_SmoothingGroup: -1
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 320000003100000030000000320000003300000031000000
+    m_SmoothingGroup: -1
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 0}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: -1
+    m_TextureGroup: -1
+  - m_Indexes: 440000004500000048000000470000004800000045000000450000004600000047000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 340000003500000036000000370000003400000036000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 3a0000003b000000390000003b0000003800000039000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 3d0000003e0000003c0000003c0000003e0000003f000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 410000004300000040000000410000004200000043000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 490000004a0000004d0000004d0000004a0000004c0000004c0000004a0000004b000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 4e0000004f000000500000004e0000005000000051000000550000004e00000051000000550000005100000054000000510000005300000054000000510000005200000053000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 580000005900000057000000590000005600000057000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 5f0000006000000061000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  - m_Indexes: 620000006400000065000000640000006200000063000000
+    m_SmoothingGroup: 0
+    m_Uv:
+      m_UseWorldSpace: 0
+      m_FlipU: 0
+      m_FlipV: 0
+      m_SwapUV: 0
+      m_Fill: 1
+      m_Scale: {x: 1, y: 1}
+      m_Offset: {x: 0, y: 0}
+      m_Rotation: 0
+      m_Anchor: 9
+    m_Material: {fileID: 2100000, guid: c22777d6e868e4f2fb421913386b154e, type: 2}
+    m_SubmeshIndex: 0
+    m_ManualUV: 0
+    elementGroup: 0
+    m_TextureGroup: -1
+  m_SharedVertices:
+  - m_Vertices: 2d0000003000000052000000
+  - m_Vertices: 290000002c00000051000000
+  - m_Vertices: 250000002800000050000000
+  - m_Vertices: 2400000037000000460000004f000000
+  - m_Vertices: 380000003f0000004800000058000000
+  - m_Vertices: 390000004c00000057000000
+  - m_Vertices: 40000000490000005400000064000000
+  - m_Vertices: 31000000530000005f00000065000000
+  - m_Vertices: 000000000d0000001c000000
+  - m_Vertices: 010000000800000011000000
+  - m_Vertices: 02000000090000000c000000
+  - m_Vertices: 030000001000000015000000
+  - m_Vertices: 040000001400000019000000
+  - m_Vertices: 05000000180000005b000000
+  - m_Vertices: 06000000210000005a000000
+  - m_Vertices: 070000001d00000020000000
+  - m_Vertices: 0a000000130000002600000036000000
+  - m_Vertices: 0b0000000e000000270000002a000000
+  - m_Vertices: 0f0000001e0000002b0000002e000000
+  - m_Vertices: 1200000017000000350000003e00000044000000
+  - m_Vertices: 160000001b0000003a0000003d000000420000004b000000
+  - m_Vertices: 1a000000410000005c00000063000000
+  - m_Vertices: 23000000330000005e00000060000000
+  - m_Vertices: 1f000000220000002f00000032000000
+  - m_Vertices: 3400000045000000
+  - m_Vertices: 3b0000003c000000
+  - m_Vertices: 430000004a000000
+  - m_Vertices: 470000004e00000059000000
+  - m_Vertices: 4d0000005500000056000000
+  - m_Vertices: 5d0000006100000062000000
+  m_SharedTextures: []
+  m_Positions:
+  - {x: 3.96344, y: -0.17660828, z: -3.5823097}
+  - {x: 3.9332275, y: 0.15886135, z: -5.1689587}
+  - {x: 3.879547, y: -0.176612, z: -4.9145136}
+  - {x: 4.090576, y: 0.15956903, z: -4.759659}
+  - {x: 4.1531982, y: 0.15956903, z: -3.816492}
+  - {x: 4.0763245, y: 0.15956903, z: -2.7509432}
+  - {x: 3.8497314, y: 0.15956903, z: -2.016899}
+  - {x: 3.739746, y: 0.15854704, z: -2.2865992}
+  - {x: 3.9332275, y: 0.15886135, z: -5.1689587}
+  - {x: 3.879547, y: -0.176612, z: -4.9145136}
+  - {x: 3.6892395, y: -0.67029154, z: -7.741728}
+  - {x: 2.6689758, y: -0.665574, z: -7.3511143}
+  - {x: 3.879547, y: -0.176612, z: -4.9145136}
+  - {x: 3.96344, y: -0.17660828, z: -3.5823097}
+  - {x: 2.6689758, y: -0.665574, z: -7.3511143}
+  - {x: 4.270508, y: -0.17694588, z: -3.5637207}
+  - {x: 4.090576, y: 0.15956903, z: -4.759659}
+  - {x: 3.9332275, y: 0.15886135, z: -5.1689587}
+  - {x: 6.8077087, y: 0.09417427, z: -6.88128}
+  - {x: 3.6892395, y: -0.67029154, z: -7.741728}
+  - {x: 4.1531982, y: 0.15956903, z: -3.816492}
+  - {x: 4.090576, y: 0.15956903, z: -4.759659}
+  - {x: 7.8711243, y: -1.264823, z: -4.2073383}
+  - {x: 6.8077087, y: 0.09417427, z: -6.88128}
+  - {x: 4.0763245, y: 0.15956903, z: -2.7509432}
+  - {x: 4.1531982, y: 0.15956903, z: -3.816492}
+  - {x: 6.5158386, y: -0.12032478, z: -1.1209774}
+  - {x: 7.8711243, y: -1.264823, z: -4.2073383}
+  - {x: 3.96344, y: -0.17660828, z: -3.5823097}
+  - {x: 3.739746, y: 0.15854704, z: -2.2865992}
+  - {x: 4.270508, y: -0.17694588, z: -3.5637207}
+  - {x: 0, y: 0.1593441, z: 0}
+  - {x: 3.739746, y: 0.15854704, z: -2.2865992}
+  - {x: 3.8497314, y: 0.15956903, z: -2.016899}
+  - {x: 0, y: 0.1593441, z: 0}
+  - {x: 2.024292, y: -0.3871132, z: 0.74178314}
+  - {x: 3.965332, y: 1.7019378, z: -7.039212}
+  - {x: 3.8463135, y: 1.7193546, z: -7.0500193}
+  - {x: 3.6892395, y: -0.67029154, z: -7.741728}
+  - {x: 2.6689758, y: -0.665574, z: -7.3511143}
+  - {x: 3.8463135, y: 1.7193546, z: -7.0500193}
+  - {x: 3.58786, y: 1.7588193, z: -3.9265642}
+  - {x: 2.6689758, y: -0.665574, z: -7.3511143}
+  - {x: 4.270508, y: -0.17694588, z: -3.5637207}
+  - {x: 3.58786, y: 1.7588193, z: -3.9265642}
+  - {x: 1.4711609, y: 1.6314664, z: -0.54779434}
+  - {x: 4.270508, y: -0.17694588, z: -3.5637207}
+  - {x: 0, y: 0.1593441, z: 0}
+  - {x: 1.4711609, y: 1.6314664, z: -0.54779434}
+  - {x: 1.901123, y: 1.4021392, z: -0.17526817}
+  - {x: 0, y: 0.1593441, z: 0}
+  - {x: 2.024292, y: -0.3871132, z: 0.74178314}
+  - {x: 6.791168, y: 0.09774161, z: -6.8847046}
+  - {x: 6.8077087, y: 0.09417427, z: -6.88128}
+  - {x: 3.6892395, y: -0.67029154, z: -7.741728}
+  - {x: 3.965332, y: 1.7019378, z: -7.039212}
+  - {x: 6.123993, y: 0.50064445, z: -6.331626}
+  - {x: 6.86615, y: 0.64508164, z: -4.463956}
+  - {x: 7.8711243, y: -1.264823, z: -4.2073383}
+  - {x: 7.868164, y: -0.6543878, z: -4.2092047}
+  - {x: 7.868164, y: -0.6543878, z: -4.2092047}
+  - {x: 7.8711243, y: -1.264823, z: -4.2073383}
+  - {x: 6.8077087, y: 0.09417427, z: -6.88128}
+  - {x: 6.123993, y: 0.50064445, z: -6.331626}
+  - {x: 5.8236084, y: 1.5220617, z: -1.9893408}
+  - {x: 6.5158386, y: -0.12032478, z: -1.1209774}
+  - {x: 7.8711243, y: -1.264823, z: -4.2073383}
+  - {x: 7.8795776, y: -0.43161863, z: -4.193898}
+  - {x: 6.8077087, y: 0.09417427, z: -6.88128}
+  - {x: 6.791168, y: 0.09774161, z: -6.8847046}
+  - {x: 3.965332, y: 1.7019378, z: -7.039212}
+  - {x: 3.8322754, y: 1.6782843, z: -6.7675314}
+  - {x: 6.123993, y: 0.50064445, z: -6.331626}
+  - {x: 5.8236084, y: 1.5220617, z: -1.9893408}
+  - {x: 7.8795776, y: -0.43161863, z: -4.193898}
+  - {x: 7.8711243, y: -1.264823, z: -4.2073383}
+  - {x: 6.86615, y: 0.64508164, z: -4.463956}
+  - {x: 5.8122253, y: 1.4828643, z: -2.0400257}
+  - {x: 3.8322754, y: 1.6782843, z: -6.7675314}
+  - {x: 3.965332, y: 1.7019378, z: -7.039212}
+  - {x: 3.8463135, y: 1.7193546, z: -7.0500193}
+  - {x: 3.58786, y: 1.7588193, z: -3.9265642}
+  - {x: 1.4711609, y: 1.6314664, z: -0.54779434}
+  - {x: 1.901123, y: 1.4021392, z: -0.17526817}
+  - {x: 5.8236084, y: 1.5220617, z: -1.9893408}
+  - {x: 5.8122253, y: 1.4828643, z: -2.0400257}
+  - {x: 5.8122253, y: 1.4828643, z: -2.0400257}
+  - {x: 6.86615, y: 0.64508164, z: -4.463956}
+  - {x: 6.123993, y: 0.50064445, z: -6.331626}
+  - {x: 3.8322754, y: 1.6782843, z: -6.7675314}
+  - {x: 3.8497314, y: 0.15956903, z: -2.016899}
+  - {x: 4.0763245, y: 0.15956903, z: -2.7509432}
+  - {x: 6.5158386, y: -0.12032478, z: -1.1209774}
+  - {x: 6.4295044, y: -0.16137719, z: -1.1083803}
+  - {x: 2.024292, y: -0.3871132, z: 0.74178314}
+  - {x: 1.901123, y: 1.4021392, z: -0.17526817}
+  - {x: 2.024292, y: -0.3871132, z: 0.74178314}
+  - {x: 6.4295044, y: -0.16137719, z: -1.1083803}
+  - {x: 6.4295044, y: -0.16137719, z: -1.1083803}
+  - {x: 6.5158386, y: -0.12032478, z: -1.1209774}
+  - {x: 5.8236084, y: 1.5220617, z: -1.9893408}
+  - {x: 1.901123, y: 1.4021392, z: -0.17526817}
+  m_Textures0:
+  - {x: 3.7729378, y: 0.82101023}
+  - {x: 5.3561797, y: 1.1163828}
+  - {x: 5.099402, y: 0.7818662}
+  - {x: 4.9551153, y: 1.1635373}
+  - {x: 4.016171, y: 1.1920928}
+  - {x: 2.9481306, y: 1.1857061}
+  - {x: 2.2038288, y: 1.1358484}
+  - {x: 2.467792, y: 1.1025904}
+  - {x: 7.5216765, y: 0.00000033756675}
+  - {x: 6.281114, y: 0.00000019145983}
+  - {x: 7.5216765, y: 0.31699705}
+  - {x: 6.281114, y: 0.31699693}
+  - {x: 5.553885, y: 0.00000019145983}
+  - {x: 1.5550747, y: -0.000000019618653}
+  - {x: 5.553885, y: 0.31699693}
+  - {x: 1.5550747, y: 0.3169967}
+  - {x: 3.88508, y: 0.00000039224955}
+  - {x: 0.6767904, y: 0.00000033756675}
+  - {x: 3.88508, y: 0.31699705}
+  - {x: 0.6767904, y: 0.31699705}
+  - {x: -0.5183949, y: 0.0000003245342}
+  - {x: -3.3746374, y: 0.00000039224955}
+  - {x: -0.5183949, y: 0.31699705}
+  - {x: -3.3746374, y: 0.31699705}
+  - {x: -4.0188046, y: 0.0000004371937}
+  - {x: -7.2963347, y: 0.0000003245342}
+  - {x: -4.0188046, y: 0.31699717}
+  - {x: -7.2963347, y: 0.31699705}
+  - {x: 5.5621347, y: -0.000000019618653}
+  - {x: 0, y: 0}
+  - {x: 5.5621347, y: 0.3169967}
+  - {x: -0.000000018840275, y: 0.3169967}
+  - {x: 0, y: 0}
+  - {x: -2.2268493, y: -0.00000027307448}
+  - {x: 0.000000012408115, y: 0.3169967}
+  - {x: -2.2268493, y: 0.31699646}
+  - {x: 3.0108473, y: -0.37104863}
+  - {x: 2.8914375, y: -0.35296953}
+  - {x: 2.6452653, y: -2.8334818}
+  - {x: 1.6848376, y: -2.689303}
+  - {x: 7.363636, y: 2.9761589}
+  - {x: 4.229569, y: 3.0203333}
+  - {x: 7.559026, y: 0.3066103}
+  - {x: 3.928759, y: 1.6109265}
+  - {x: 5.2440233, y: 1.3053328}
+  - {x: 1.2573037, y: 1.1682653}
+  - {x: 5.3087482, y: -0.7780926}
+  - {x: 0, y: 0.1480508}
+  - {x: -1.1298923, y: 1.9597014}
+  - {x: -1.6728656, y: 1.6743696}
+  - {x: 0, y: 0.12806822}
+  - {x: -2.1520867, y: -0.2346484}
+  - {x: 5.002574, y: -1.0937643}
+  - {x: 5.0194573, y: -1.0973691}
+  - {x: 1.7863669, y: -1.869869}
+  - {x: 2.2183628, y: 0.5667272}
+  - {x: -4.392161, y: 0.51423836}
+  - {x: -5.5679865, y: 0.6557734}
+  - {x: -6.6052012, y: -1.2541342}
+  - {x: -6.601875, y: -0.64369804}
+  - {x: -1.0177804, y: -0.68437994}
+  - {x: -1.0149556, y: -1.2948186}
+  - {x: -3.8925927, y: 0.0641864}
+  - {x: -3.6331706, y: 0.4734898}
+  - {x: -3.9311688, y: -1.0661916}
+  - {x: -3.365918, y: -2.9664974}
+  - {x: -6.7325234, y: -4.040415}
+  - {x: -6.7229705, y: -3.3266766}
+  - {x: 5.928301, y: -6.873625}
+  - {x: 5.912076, y: -6.8770604}
+  - {x: 2.663065, y: -7.0314484}
+  - {x: 2.557659, y: -6.759961}
+  - {x: 5.133404, y: -6.3239064}
+  - {x: -3.4053798, y: -1.2513233}
+  - {x: -6.060434, y: -3.6573348}
+  - {x: -6.0712814, y: -4.37258}
+  - {x: -6.063798, y: -2.2000303}
+  - {x: -3.4515016, y: -1.2732677}
+  - {x: 3.7943106, y: -6.825629}
+  - {x: 3.926813, y: -7.09808}
+  - {x: 3.807439, y: -7.109403}
+  - {x: 3.548178, y: -3.989096}
+  - {x: 1.4348041, y: -0.60628515}
+  - {x: 1.8697218, y: -0.22621901}
+  - {x: 5.7886057, y: -2.046458}
+  - {x: 5.7780905, y: -2.0957162}
+  - {x: 4.3095627, y: -0.90580887}
+  - {x: 5.640339, y: -3.3014}
+  - {x: 5.067764, y: -5.2332406}
+  - {x: 2.4937544, y: -5.684123}
+  - {x: -3.8450384, y: -2.028723}
+  - {x: -4.0715714, y: -2.751825}
+  - {x: -6.516882, y: -1.1081603}
+  - {x: -6.4315157, y: -1.0880581}
+  - {x: -2.0326664, y: 0.790769}
+  - {x: -1.8337955, y: 1.0145499}
+  - {x: -1.613511, y: -0.98771197}
+  - {x: -6.390136, y: -0.7351021}
+  - {x: -6.329265, y: -0.975286}
+  - {x: -6.41333, y: -0.9528245}
+  - {x: -6.130903, y: 1.0091082}
+  - {x: -1.8098903, y: 0.86774665}
+  m_Textures2: []
+  m_Textures3: []
+  m_Tangents:
+  - {x: -0.058593832, y: -0.089869514, z: -0.9942285, w: 1}
+  - {x: -0.13649267, y: 0.044503268, z: -0.98964095, w: 1}
+  - {x: -0.056868434, y: 0.028761458, z: -0.99796736, w: 1}
+  - {x: -0.13648055, y: 0.043100823, z: -0.9897047, w: 1}
+  - {x: 0.010139705, y: 0.010427677, z: -0.99989426, w: 1}
+  - {x: 0.15153874, y: -0.025333252, z: -0.9881267, w: 1}
+  - {x: -0.40441173, y: -0.2635335, z: -0.875786, w: -1}
+  - {x: -0.74301153, y: 0.2100591, z: -0.6354597, w: -1}
+  - {x: 0.12646797, y: 0.790355, z: -0.5994538, w: -1}
+  - {x: 0.6516512, y: 0.5184962, z: -0.55363554, w: -1}
+  - {x: 0.6516512, y: 0.5184962, z: -0.55363554, w: -1}
+  - {x: 0.9338868, y: -0.004317974, z: -0.35754272, w: -1}
+  - {x: -0.06284794, y: -0.0000025452089, z: -0.9980231, w: -1}
+  - {x: -0.32837272, y: -0.09361041, z: -0.93989813, w: -1}
+  - {x: -0.32837272, y: -0.09361041, z: -0.93989813, w: -1}
+  - {x: -0.38674864, y: -0.11799717, z: -0.91460496, w: -1}
+  - {x: 0.35882965, y: 0.0016138577, z: 0.9334017, w: -1}
+  - {x: 0.9215888, y: 0.12022175, z: 0.3690812, w: -1}
+  - {x: 0.9215888, y: 0.12022175, z: 0.3690812, w: -1}
+  - {x: 0.9381399, y: 0.22997692, z: 0.25885153, w: -1}
+  - {x: 0.066250525, y: -0.0000003236384, z: 0.99780303, w: -1}
+  - {x: 0.3061832, y: -0.2659916, z: 0.91405714, w: -1}
+  - {x: 0.3061832, y: -0.2659916, z: 0.91405714, w: -1}
+  - {x: 0.3341549, y: -0.42703488, z: 0.8402272, w: -1}
+  - {x: -0.071958594, y: 0.00000009311206, z: 0.9974076, w: -1}
+  - {x: -0.33626917, y: 0.16841443, z: 0.92658496, w: -1}
+  - {x: -0.33626917, y: 0.16841443, z: 0.92658496, w: -1}
+  - {x: -0.38071808, y: 0.32150486, z: 0.8669997, w: -1}
+  - {x: 0.16485403, y: -0.24699697, z: -0.9548904, w: -1}
+  - {x: 0.36718857, y: -0.18176326, z: -0.91221416, w: -1}
+  - {x: 0.36718857, y: -0.18176326, z: -0.91221416, w: -1}
+  - {x: 0.7663827, y: -0.060350403, z: -0.6395431, w: -1}
+  - {x: -0.37759942, y: -0.0035087497, z: -0.92596245, w: -1}
+  - {x: -0.8917738, y: 0.13123614, z: -0.43303174, w: -1}
+  - {x: -0.8917738, y: 0.13123614, z: -0.43303174, w: -1}
+  - {x: -0.9101623, y: 0.24569853, z: -0.33352172, w: -1}
+  - {x: 0.99141425, y: 0.000000456427, z: 0.13075894, w: -1}
+  - {x: 0.9932886, y: 0.06264631, z: -0.09722766, w: -1}
+  - {x: 0.9932886, y: 0.06264631, z: -0.09722766, w: -1}
+  - {x: 0.93953073, y: 0.1224663, z: -0.31981868, w: -1}
+  - {x: 0.08877361, y: -0.00000001087946, z: -0.99605185, w: -1}
+  - {x: -0.16081165, y: 0.14867534, z: -0.9757229, w: -1}
+  - {x: -0.16081165, y: 0.14867534, z: -0.9757229, w: -1}
+  - {x: -0.45888317, y: 0.26769283, z: -0.8472112, w: -1}
+  - {x: 0.54162425, y: -0.000000026737728, z: -0.84062076, w: -1}
+  - {x: 0.6675921, y: 0.075024046, z: -0.7407376, w: -1}
+  - {x: 0.6675921, y: 0.075024046, z: -0.7407376, w: -1}
+  - {x: 0.80151933, y: 0.14298797, z: -0.5806214, w: -1}
+  - {x: -0.9167604, y: -0.00000004309695, z: -0.39943755, w: -1}
+  - {x: -0.9401341, y: 0.04927342, z: -0.33722386, w: -1}
+  - {x: -0.9401341, y: 0.04927342, z: -0.33722386, w: -1}
+  - {x: -0.95734113, y: 0.09879978, z: -0.2715448, w: -1}
+  - {x: 0.97567123, y: 0.002007765, z: 0.21922961, w: -1}
+  - {x: 0.9725459, y: -0.0000018247343, z: 0.23271105, w: -1}
+  - {x: 0.97567123, y: 0.002007765, z: 0.21922961, w: -1}
+  - {x: 0.9786246, y: 0.0040361416, z: 0.20561522, w: -1}
+  - {x: -0.4097063, y: -0.001396905, z: -0.9122165, w: 1}
+  - {x: -0.42681447, y: 0.8345302, z: -0.34840912, w: 1}
+  - {x: -0.9697171, y: 0.000000003517813, z: -0.24423103, w: -1}
+  - {x: -0.42681447, y: 0.8345302, z: -0.34840912, w: 1}
+  - {x: 0.20880282, y: 0.032408766, z: 0.97742057, w: -1}
+  - {x: 0.36805895, y: 0.000000013587803, z: 0.9298025, w: -1}
+  - {x: 0.20880282, y: 0.032408766, z: 0.97742057, w: -1}
+  - {x: -0.051593192, y: -0.0014060449, z: 0.9986672, w: -1}
+  - {x: -0.35579336, y: 0.000000030452934, z: 0.93456465, w: -1}
+  - {x: -0.37956348, y: -0.01565843, z: 0.9250332, w: -1}
+  - {x: -0.40723523, y: -0.032499064, z: 0.9127449, w: -1}
+  - {x: -0.37956348, y: -0.01565843, z: 0.9250332, w: -1}
+  - {x: 0.9595395, y: -0.28157377, z: -0.00048706098, w: -1}
+  - {x: 0.91038674, y: -0.41375837, z: -0.00006648128, w: -1}
+  - {x: 0.87686354, y: -0.48073938, z: 0.0000028906363, w: -1}
+  - {x: 0.8801863, y: -0.47462833, z: 0.000004077055, w: -1}
+  - {x: 0.9251445, y: -0.37961468, z: 0.00057976757, w: -1}
+  - {x: 0.62833273, y: 0.44575888, z: 0.63757116, w: -1}
+  - {x: 0.6881919, y: 0.21280631, z: 0.6936177, w: -1}
+  - {x: 0.8315258, y: 0.50097597, z: 0.23997499, w: -1}
+  - {x: 0.5334006, y: 0.26660612, z: 0.80274844, w: -1}
+  - {x: 0.32802793, y: 0.16927065, z: 0.92937887, w: -1}
+  - {x: 0.8677873, y: -0.49681556, z: 0.010922541, w: -1}
+  - {x: 0.9913997, y: -0.13081238, z: -0.0038520854, w: -1}
+  - {x: 0.7282543, y: -0.68482727, z: 0.02563587, w: -1}
+  - {x: 0.8783844, y: -0.47572982, z: -0.04606558, w: -1}
+  - {x: 0.95182383, y: -0.30647922, z: -0.010100068, w: -1}
+  - {x: 0.9867174, y: -0.16238636, z: -0.00441167, w: -1}
+  - {x: 0.9332001, y: -0.35667634, z: -0.043812104, w: -1}
+  - {x: 0.90639603, y: -0.42010245, z: -0.04427301, w: -1}
+  - {x: 0.90918386, y: -0.41570818, z: -0.023905806, w: -1}
+  - {x: 0.8895407, y: -0.45670012, z: -0.011937596, w: -1}
+  - {x: 0.8681057, y: -0.4963794, z: 0.00000005160544, w: -1}
+  - {x: 0.8895407, y: -0.45670012, z: -0.011937596, w: -1}
+  - {x: -0.9969776, y: 0.07706067, z: 0.009862047, w: -1}
+  - {x: -0.9955509, y: -0.092338495, z: -0.018762758, w: -1}
+  - {x: -0.9496238, y: -0.30759886, z: -0.059980232, w: -1}
+  - {x: -0.9989333, y: -0.04486275, z: -0.0109381, w: -1}
+  - {x: -0.99905044, y: 0.043409996, z: 0.0037151782, w: -1}
+  - {x: -0.9309132, y: 0.000000024571143, z: 0.36524045, w: -1}
+  - {x: -0.9309132, y: 0.000000024571143, z: 0.36524045, w: -1}
+  - {x: -0.9309132, y: 0.000000024571143, z: 0.36524045, w: -1}
+  - {x: -0.9680122, y: -0.117946304, z: 0.22145218, w: -1}
+  - {x: -0.9728887, y: -0.22964408, z: 0.02740819, w: -1}
+  - {x: -0.9680122, y: -0.117946304, z: 0.22145218, w: -1}
+  - {x: -0.9147673, y: 0.000000022346196, z: 0.40398115, w: -1}
+  m_Colors: []
+  m_UnwrapParameters:
+    m_HardAngle: 88
+    m_PackMargin: 20
+    m_AngleError: 8
+    m_AreaError: 15
+  m_PreserveMeshAssetOnDestroy: 0
+  assetGuid: 
+  m_Mesh: {fileID: 0}
+  m_VersionIndex: 5832
+  m_IsSelectable: 1
+  m_SelectedFaces: 0e000000
+  m_SelectedEdges:
+  - a: 52
+    b: 53
+  - a: 53
+    b: 54
+  - a: 55
+    b: 52
+  - a: 54
+    b: 55
+  m_SelectedVertices: 34000000350000003600000037000000
+--- !u!33 &8522521462531759681
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6233198356389761449}
+  m_Mesh: {fileID: 0}
+--- !u!64 &4143968559062161361
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6233198356389761449}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 0}
